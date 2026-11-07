@@ -4,7 +4,6 @@
 
 # System and Network Administrator (SNA) Foundations
 
-> **Comprehensive Technical Notes & Operational Reference for BSIT Students**  
 > A structured curriculum covering enterprise server administration, Linux operating system internals, legacy and modern Red Hat Enterprise Linux (RHEL) operational models, networking utilities, disk architecture, and field cheatsheets.
 
 ---
@@ -15,7 +14,7 @@ The **System and Network Administrator (SNA)** section is an essential foundatio
 
 In modern cybersecurity and enterprise IT operations, defensive analysts and security engineers cannot defend systems they do not understand. Effective threat detection, incident triage, and server hardening require a thorough, hands-on understanding of operating system architectures, network packet flows, identity databases, storage subsystems, and remote administrative tools.
 
-This curriculum organizes foundational university study notes, practical command syntax, and high-density operational cheatsheets into an accessible, step-by-step learning resource.
+This curriculum organizes foundational study notes, practical command syntax, and high-density operational cheatsheets into an accessible, step-by-step learning resource open to any learner.
 
 ```mermaid
 flowchart TD
@@ -66,15 +65,21 @@ System-and-Network-Administrator/
 ├── 06-Remote-File-Management/                # Cross-Platform Remote Administration
 │   └── 01-PuTTY-and-WinSCP.md                # SSH/SFTP, PuTTYgen keypairs, CRLF vs LF line endings
 │
-├── assignments/                              # Structured Academic Coursework & Lab Assignments
-│   ├── README.md                             # Assignments hub and student submission guidelines
+├── assignments/                              # Practical Assignments & Lab Exercises
+│   ├── README.md                             # Assignments hub and navigation index
 │   ├── Assignment-01-Linux-File-System-Hierarchy.md # Detailed FHS assignment with lab exercises
 │   ├── Assignment-02-MBR-vs-GPT-Partitioning-Schemes.md # Comprehensive MBR vs GPT comparison
 │   ├── Assignment-03-Linux-Text-Processing-and-Regular-Expressions.md # Text stream filtering & regex
 │   ├── Remote linux server manage using putty/ # Assignment 04: PuTTY & WinSCP management lab
 │   │   ├── README.md                         # Detailed assignment report with step-by-step screenshots
 │   │   └── Screenshot/                       # Complete visual evidence (1.png - 34.png)
-│   └── Raid assigment/                       # Assignment 05: Partitioning, Swap & Software RAID 1
+│   ├── Linux Terminal and File Management/   # Assignment 05: Core terminal operations (15 tasks)
+│   │   ├── README.md                         # Full task guide with commands & screenshot references
+│   │   └── Screenshot/                       # Visual evidence screenshots per task
+│   ├── Copy-Command-Linux-All-Cases/         # Assignment 06: cp command — all 4 practical cases
+│   │   ├── README.md                         # Case-by-case guide with commands & expected output
+│   │   └── screenshots/                      # Visual evidence (case1–case4 screenshots)
+│   └── Raid assigment/                       # Assignment 07: Partitioning, Swap & Software RAID 1
 │       ├── README.md                         # Hands-on lab report with troubleshooting & verification
 │       └── Screenshot/                       # Visual evidence screenshots (1.png - 13.png)
 │
@@ -93,9 +98,9 @@ System-and-Network-Administrator/
 
 ---
 
-## 📝 Coursework & Practical Assignments
+## 📝 Practical Assignments & Exercises
 
-To bridge the gap between classroom theory and real-world system administration, practical assignments are provided with step-by-step terminal exercises, architectural diagrams, visual lab evidence, and self-assessment answer keys:
+To bridge the gap between theory and real-world system administration, practical assignments are provided with step-by-step terminal exercises, architectural diagrams, visual lab evidence, and answer keys:
 
 * **[Assignment 01: Linux Filesystem Hierarchy Standard (FHS)](assignments/Assignment-01-Linux-File-System-Hierarchy.md)**  
   *Detailed examination of the unified inverted tree (`/`), Windows drive letters vs. Linux mount points, the three "roots" (`/`, `root`, `/root`), 18 primary FHS directories, dynamic virtual filesystems (`/proc`, `/sys`), and 5 hands-on terminal lab exercises.*
@@ -105,10 +110,14 @@ To bridge the gap between classroom theory and real-world system administration,
   *Mastering Unix stream filtering, sorting, and deduplication (`cat`, `sort`, `uniq`, `wc`), alongside practical regular expression pattern matching (`^`, `$`, `\b`, `[0-9]`, `[A-Z]`, whitespace tolerance) across structured tabular datasets.*
 * **[Assignment 04: Remote Linux Server Management Using PuTTY & WinSCP](assignments/Remote%20linux%20server%20manage%20using%20putty/README.md)**  
   *Complete hands-on report covering PuTTY SSH terminal administration, WinSCP graphical SFTP file transfers, POSIX file permissions (`chmod`), root privilege escalation (`su -`), configuration editing with safety backups (`diff`/`nano`), 500 MB data transfer with SHA-256 validation, firewall persistence (`iptables`), and RSA-2048 public-key authentication with 34 annotated screenshots.*
-* **[Assignment 05: Disk Partitioning, Swap Configuration, and Software RAID 1 Mirroring](assignments/Raid%20assigment/README.md)**  
+* **[Assignment 05: Linux Terminal and File Management](assignments/Linux%20Terminal%20and%20File%20Management/README.md)**  
+  *Fifteen structured practical tasks covering the complete lifecycle of Linux file and directory management — file creation (`touch`, `echo`), directory navigation (`mkdir`, `cd`, `pwd`), file operations (`mv`, `cp`, `rm`), permission management (`chmod`, `ls -l`), shell scripting setup, and I/O redirection (`>>`, `cat`) with screenshot evidence for each task.*
+* **[Assignment 06: Copy Command in Linux — All Practical Cases](assignments/Copy-Command-Linux-All-Cases/README.md)**  
+  *Four progressive cases demonstrating the full power of the Linux `cp` command: file-to-file copy, single file into a directory, multiple files into a directory simultaneously, and recursive directory tree duplication using `cp -r` — with expected outputs and screenshot evidence for each case.*
+* **[Assignment 07: Disk Partitioning, Swap Configuration, and Software RAID 1 Mirroring](assignments/Raid%20assigment/README.md)**  
   *Comprehensive lab guide covering MBR repartitioning (`fdisk`), kernel resource lock troubleshooting (`swapoff`, `vgremove`, `wipefs`), equal partition creation with Hex IDs `fd` (RAID) and `82` (Swap), virtual memory paging activation (`mkswap`, `swapon`), mirrored array assembly (`mdadm`), ext4 formatting, and health verification (`lsblk`, `/proc/mdstat` `[UU]`) with 13 terminal screenshots.*
-* **[Assignments Hub & Guidelines](assignments/README.md)**  
-  *Master index of all academic coursework and practical guidelines for terminal-based practice.*
+* **[Assignments Hub & Index](assignments/README.md)**  
+  *Master index of all practical assignments and navigation hub.*
 
 ---
 
@@ -149,7 +158,7 @@ flowchart LR
 | **Primary Goal** | Deep conceptual learning, exam preparation, and understanding underlying mechanisms | Rapid command syntax lookup during live terminal operations |
 | **Depth** | Exhaustive explanations, working principles, edge cases, and architectural diagrams | Dense command tables, flags, and high-frequency one-liners |
 | **Pedagogical Features** | Key points to remember, comprehensive glossaries, practice questions, and answer keys | Minimal text; maximum syntax density |
-| **Usage Scenario** | Studying for university exams, RHCSA, CCNA, or understanding *why* systems behave as they do | Working in a live SSH terminal or troubleshooting an active incident |
+| **Usage Scenario** | Studying for certifications (RHCSA, CCNA) or understanding *why* systems behave as they do | Working in a live SSH terminal or troubleshooting an active incident |
 
 When working on active lab machines, keep the [Cheatsheets Directory](cheatsheets/README.md) bookmarked. When building core knowledge, read the full chapter notes.
 

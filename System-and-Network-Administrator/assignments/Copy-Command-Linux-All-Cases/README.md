@@ -83,7 +83,7 @@ kashifmashi
 
 #### Visual Evidence & Screenshot
 
-![Case 1: Copy Data from One File to Another](screenshots/case1.png)
+![Case 1: Copy Data from One File to Another](screenshots/1.jpg)
 *Figure 1: Terminal output showing `file1.txt` created with `echo`, copied to `file2.txt` using `cp`, and contents verified using `cat`.*
 
 ---
@@ -120,7 +120,7 @@ kashifmashi
 
 #### Visual Evidence & Screenshot
 
-![Case 2: Copy a Single File into a Directory](screenshots/case2.png)
+![Case 2: Copy a Single File into a Directory](screenshots/2.jpg)
 *Figure 2: Terminal showing `mkdir kashif`, copying `file1.txt` into the `kashif/` directory, and verifying via `ls` and `cat`.*
 
 ---
@@ -157,7 +157,7 @@ file1.txt  file2.txt  file3.txt
 
 #### Visual Evidence & Screenshot
 
-![Case 3: Copy Multiple Files into a Directory](screenshots/case3.png)
+![Case 3: Copy Multiple Files into a Directory](screenshots/3.jpg)
 *Figure 3: Terminal showing three files created and copied into the `kashif/` directory, confirmed with `ls`.*
 
 ---
@@ -206,7 +206,7 @@ nested.txt
 
 #### Visual Evidence & Screenshot
 
-![Case 4: Recursively Copy Directories and Subdirectories](screenshots/case4.png)
+![Case 4: Recursively Copy Directories and Subdirectories](screenshots/4.jpg)
 *Figure 4: Terminal demonstrating recursive directory structure creation, `cp -r` execution, and full tree verification using `ls -R`.*
 
 ---
