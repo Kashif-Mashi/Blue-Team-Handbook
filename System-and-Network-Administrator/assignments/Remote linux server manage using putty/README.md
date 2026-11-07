@@ -559,7 +559,7 @@ flowchart TD
 
 ## 14. Conclusion
 
-This practical laboratory assignment demonstrated the core competencies required to remotely manage Linux enterprise servers from a Windows administrative workstation:
+This practical guide demonstrated the core competencies required to remotely manage Linux enterprise servers from a Windows administrative workstation:
 
 1. **Secure Remote Terminal Management:** Configured and utilized **PuTTY** to execute remote administration tasks, verify system identities, monitor running services, and manage files through the command-line interface.
 2. **Graphical SFTP File Operations:** Leveraged **WinSCP** to browse remote directory trees, transfer single and bulk files, rename items, and safeguard against accidental file overwrites.

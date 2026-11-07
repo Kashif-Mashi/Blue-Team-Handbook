@@ -1,10 +1,9 @@
 # System and Network Administration (SNA)
 # Assignment 03: Linux Text Processing and Regular Expressions
 
-> **Course:** BSIT — System and Network Administration (SNA)  
 > **Topic:** Core Command-Line Text Processing Filters and Regular Expressions  
-> **Document Type:** Coursework Assignment & Comprehensive Operational Reference  
-> **Target Audience:** Systems Administrators, Network Engineers, and Security Analysts  
+> **Document Type:** Technical Reference & Comprehensive Operational Guide  
+> **Target Audience:** Systems Administrators, Network Engineers, Security Analysts, and Self-Learners  
 
 ---
 
@@ -45,9 +44,9 @@ This assignment evaluates practical proficiency in Unix text stream processing, 
 
 ---
 
-## 🧠 Core Objectives & Student Learning Outcomes
+## 🧠 Core Objectives & Learning Outcomes
 
-By studying and completing this assignment, students and administrators will be able to:
+By studying and completing this guide, readers and administrators will be able to:
 
 1. **Leverage the Unix Philosophy:** Combine modular single-purpose utilities (`cat`, `sort`, `uniq`, `wc`, `grep`) using standard input/output streams and pipes (`|`).
 2. **Master Collation & Sorting:** Understand ASCII and dictionary sorting mechanisms, reverse sorting, and numeric sorting using `sort`.
@@ -517,7 +516,7 @@ grep -E '[0-9]+' records.txt
 
 ## 3. Systematic Task Summary Matrix
 
-The following table consolidates all five assignment questions into a quick-reference study guide:
+The following table consolidates all five practical exercises into a quick-reference guide:
 
 | Task ID | Operational Requirement | Command / Solution | Key Syntax Mechanics |
 |---|---|---|---|

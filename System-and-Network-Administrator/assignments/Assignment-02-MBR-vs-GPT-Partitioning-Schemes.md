@@ -1,10 +1,9 @@
 # System and Network Administration (SNA)
 # Assignment 02: Comparative Analysis of MBR and GPT Partitioning Schemes
 
-> **Course:** BSIT — System and Network Administration (SNA)  
 > **Topic:** Storage Architecture: Master Boot Record (MBR) vs. GUID Partition Table (GPT)  
-> **Document Type:** Academic Coursework Assignment & Architectural Comparison  
-> **Target Audience:** Systems Administrators, Storage Engineers, and Infrastructure Architects  
+> **Document Type:** Technical Reference & Architectural Comparison  
+> **Target Audience:** Systems Administrators, Storage Engineers, Infrastructure Architects, and Self-Learners  
 
 ---
 
@@ -23,9 +22,9 @@ Understanding the deep architectural contrasts between MBR and GPT is critical f
 
 ---
 
-## 🧠 Core Objectives & Student Learning Outcomes
+## 🧠 Core Objectives & Learning Outcomes
 
-By studying this comparative report, students and administrators will be able to:
+By studying this comparative report, readers and administrators will be able to:
 
 1. **Understand Storage Layers:** Distinguish clearly between raw physical storage media, partition tables, logical partitions, and formatted filesystems.
 2. **Deconstruct MBR Sector 0:** Analyze the internal structure of the 512-byte Master Boot Record, including bootstrap code, 16-byte partition entries, and the boot signature.
