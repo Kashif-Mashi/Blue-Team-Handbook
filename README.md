@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Focus-Blue%20Team%20%7C%20SOC-0ea5e9?style=for-the-badge" alt="Focus">
   <img src="https://img.shields.io/badge/Level-Beginner%20Friendly-a855f7?style=for-the-badge" alt="Level">
   <img src="https://img.shields.io/badge/Status-Active%20Development-f97316?style=for-the-badge" alt="Status">
-  <img src="https://img.shields.io/github/stars/kashifkhanamv123/Blue-Team-Handbook?style=for-the-badge&logo=github&color=eab308" alt="Stars">
+  <img src="https://img.shields.io/github/stars/Kashif-Mashi/Blue-Team-Handbook?style=for-the-badge&logo=github&color=eab308" alt="Stars">
 </p>
 
 <p align="center">
@@ -31,6 +31,7 @@
 - [Technologies Used](#technologies-used)
 - [Getting Started](#getting-started)
 - [Repository Progress](#repository-progress)
+- [Future Roadmap](#-future-roadmap-planned-expansions)
 - [Contributing](#contributing)
 - [License](#license)
 - [Support the Project](#support-the-project)
@@ -109,44 +110,56 @@ The home lab replicates a real-world security operations environment using virtu
 
 ## Repository Structure
 
-```
+```text
 Blue-Team-Handbook/
 │
-├── Foundation/                          # Cybersecurity fundamentals and OS basics
-│   ├── Operating System Fundamentals/
-│   ├── CISSP and 8 Security Domains.pdf
+├── Foundation/                          # Cybersecurity frameworks & SIEM foundations
+│   ├── CISSP and  8 Security domains.pdf
 │   ├── NIST Cybersecurity Framework.pdf
-│   └── Understanding Logs and SIEM Theory.pdf
+│   └── Understanding Logs and SIEM theory.pdf
 │
-├── Linux/                               # Linux fundamentals for security professionals
-│   ├── Fundamentals/                    # Chapter-by-chapter theory
-│   ├── Labs/                            # Hands-on lab exercises
-│   ├── Cheat-Sheets/                    # Quick-reference command sheets
-│   ├── Resources/                       # External references and documentation
+├── Linux/                               # Linux fundamentals for Blue Team operations
+│   ├── Fundamentals/                    # 14 chapters (CLI, permissions, services, security)
+│   ├── Labs/                            # 14 hands-on labs + Solutions + Bonus Challenge
+│   ├── Cheat-Sheets/                    # Quick-reference Linux command sheet
+│   ├── Resources/                       # External documentation and references
 │   └── README.md
 │
-├── System-and-Network-Administrator/    # Systems & Network Administration foundations
+├── Windows/                             # Windows fundamentals for Blue Team operations
+│   ├── Fundamentals/                    # 16 chapters (CMD, PowerShell, NTFS, Event Viewer, Registry, Hardening)
+│   ├── Labs/                            # 14 hands-on labs + Solutions
+│   ├── Cheat Sheet/                     # Windows & PowerShell cheat sheets
+│   ├── Commands/                        # Command reference guides
+│   ├── Resources/                       # Official Microsoft & security references
+│   └── README.md
+│
+├── Windows Active Directory Lab/        # End-to-end AD lab (kashiflab.local) — Attack & Defense
+│   └── README.md                        # 10-phase VirtualBox lab (DC01, CLIENT01, KALI01)
+│
+├── System-and-Network-Administrator/    # Systems & Network Administration (SNA) track
 │   ├── 01-Introduction-to-SNA.md        # Core administration duties, SLAs & triage
 │   ├── 02-SNA-Certifications.md         # Industry credentials, homelabs & roadmaps
-│   ├── 03-Linux-Fundamentals/           # Enterprise RHEL, CLI, permissions, init
+│   ├── 03-Linux-Fundamentals/           # Enterprise RHEL, CLI, permissions, users, init, editors
 │   ├── 04-Networking/                   # Packet capture (tcpdump) & regex filtering
 │   ├── 05-Disk-Management/              # MBR vs GPT partitioning, RAID, LVM
 │   ├── 06-Remote-File-Management/       # PuTTY & WinSCP administration
-│   ├── assignments/                     # Coursework assignments & hands-on exercises
-│   ├── cheatsheets/                     # Command & operational reference cards
+│   ├── 07-Package-Management/           # CentOS package management (rpm, yum, dnf)
+│   ├── 08-SE-Linux/                     # SELinux (DAC vs MAC, policies, modes, contexts, booleans)
+│   ├── assignments/                     # Coursework assignments & CentOS server labs (DNS, FTP, Samba, Xrdp)
+│   ├── cheatsheets/                     # 9 operational quick-reference cards
 │   └── README.md
 │
-├── Security-Operations/                 # Security operations and home lab guides
-│   ├── Kali Linux Guide/
-│   ├── Ubuntu Server Guide/
-│   ├── Wazuh Deployment Guide/
+├── Security-Operations/                 # Home lab deployment & security operations guides
+│   ├── Kali Linux Guide/                # Attacker simulation VM setup
+│   ├── Ubuntu Server Guide/             # Linux endpoint deployment & hardening
+│   ├── Wazuh Deployment Guide/          # Full Wazuh SIEM/XDR deployment
 │   └── Windows 11 Installation & Configuration Guide/
 │
 ├── assets/                              # Diagrams, banners, and visual assets
 │   ├── banner.png
-│   ├── Learning-Roadmap.svg
+│   ├── Learning -Roadmap.svg
 │   ├── System and Network Administrator Banner.png
-│   └── Wazuh-Security-Framework.svg
+│   └── Wazuh-Security- Framework.svg
 │
 ├── CHANGELOG.md
 ├── CODE_OF_CONDUCT.md
@@ -215,27 +228,46 @@ Linux powers most servers, cloud environments, and cybersecurity platforms. This
 </details>
 
 <details>
-<summary><strong>🪟 Module 3 — Windows Fundamentals</strong></summary>
+<summary><strong>🪟 Module 3 — Windows Fundamentals (16 Chapters &amp; 14 Labs)</strong></summary>
 <br>
 
-The majority of enterprise environments run Windows. This module covers Windows administration concepts directly relevant to SOC and Blue Team work.
+The majority of enterprise environments run Windows. This module builds practical Windows administration and Blue Team investigation skills from installation to incident investigation.
 
 **Topics covered:**
-- Windows 11 installation and initial configuration
-- Windows file system, registry, and architecture
-- User account management and Active Directory fundamentals
-- Windows Event Logging and log locations
-- Group Policy and security hardening
+- Windows architecture, file system, Command Prompt (CMD), and PowerShell fundamentals
+- Users, groups, and NTFS permissions & access control
+- Windows processes, services, and networking fundamentals
+- Windows Event Viewer & Security logging
+- Windows Security features, Registry fundamentals, and software management
+- PowerShell scripting basics, Windows hardening, and Blue Team Windows investigation
+- 14 hands-on labs with complete solution guides
 
-📁 [Security Operations →](Security-Operations/)
+📁 [Windows Module →](Windows/README.md)
 
 </details>
 
 <details>
-<summary><strong>🖥️ System & Network Administration (SNA) Foundations</strong></summary>
+<summary><strong>🏢 Module 3B — Windows Active Directory Lab (kashiflab.local)</strong></summary>
 <br>
 
-Foundational enterprise server administration, networking utilities, disk architecture, and operational cheatsheets tailored for systems and network administrators.
+A complete 10-phase enterprise Active Directory lab built from scratch in VirtualBox (`DC01` Windows Server 2019, `CLIENT01` Windows 11 Pro, and `KALI01` Kali Linux) covering both attack simulation and defensive hardening.
+
+**Topics covered:**
+- Isolated VirtualBox lab networking, static IP addressing, DNS, and DHCP scope
+- Active Directory Domain Services (AD DS), OUs, users, and security groups
+- File shares, NTFS permissions, Access-Based Enumeration, and Group Policy (GPOs)
+- Security testing from Kali (`nmap`, `smbclient`, failed logon simulation)
+- Account lockout policies, audit policies, and tracking Event IDs `4625`, `4740`, `4720`, and `4728`
+
+📁 [Windows Active Directory Lab →](Windows%20Active%20Directory%20Lab/README.md)
+
+</details>
+
+<details>
+<summary><strong>🖥️ System &amp; Network Administration (SNA) Foundations</strong></summary>
+<br>
+
+Foundational enterprise server administration, networking utilities, storage architecture, CentOS package/security administration, server labs, and operational cheatsheets.
 
 **Topics covered:**
 - System & Network Administrator roles, operational lifecycles, and certification roadmaps (RHCSA, CCNA)
@@ -247,10 +279,11 @@ Foundational enterprise server administration, networking utilities, disk archit
 - Terminal text editors (Vim modal workflows and Nano)
 - Network packet inspection and BPF filtering with `tcpdump`
 - Regular expressions (BRE/ERE) for log analysis and pattern extraction
-- Storage partitioning: MBR vs. GPT architecture and the 2.2TB barrier
-- Fault-tolerant RAID levels and dynamic Logical Volume Management (LVM)
+- Storage partitioning: MBR vs. GPT architecture, RAID levels, and Logical Volume Management (LVM)
 - Remote server management from Windows clients using PuTTY (SSH) and WinSCP (SFTP)
-- Structured hands-on coursework assignments (Linux FHS, MBR vs. GPT Architecture, Remote Server Management, and RAID 1/Swap Storage)
+- CentOS Package Management (`rpm`, `yum`, `dnf`) with architecture diagrams ([07-Package-Management →](System-and-Network-Administrator/07-Package-Management/README.md))
+- SELinux in SNA: DAC vs. MAC, policy types (`targeted`, `minimum`, `mls`), modes (`disabled`, `enforcing`, `permissive`), contexts, and booleans ([08-SE-Linux →](System-and-Network-Administrator/08-SE-Linux/README.md))
+- Hands-on coursework & CentOS server assignments: FHS, MBR vs. GPT, Regex, PuTTY/WinSCP, RAID 1/Swap, **DNS Server**, **FTP Server**, **Samba Server**, and **xrdp Server**
 - 9 dedicated quick-reference cheatsheets
 
 📁 [SNA Module & Cheatsheets →](System-and-Network-Administrator/README.md)
@@ -366,6 +399,36 @@ Integrate everything into the day-to-day workflow of a Security Operations Cente
 
 </details>
 
+<details>
+<summary><strong>🧠 Module 11 — Operating Systems Internals (OS)</strong> &nbsp;<em>(Upcoming)</em></summary>
+<br>
+
+Deep-dive into how modern operating systems work under the hood so defenders can detect rootkits, process injection, and persistence.
+
+**Planned topics:**
+- Kernel space vs. user space architecture and system calls
+- Process & thread lifecycle, CPU scheduling, and virtual memory / paging
+- Windows Internals (PE format, handles, access tokens, LSASS, services, registry hives)
+- Linux Internals (ELF binaries, `/proc`, systemd, kernel modules, namespaces)
+- How malware abuses OS internals and how Blue Teams investigate it
+
+</details>
+
+<details>
+<summary><strong>🤖 Module 12 — AI in Blue Team &amp; SOC Automation</strong> &nbsp;<em>(Upcoming)</em></summary>
+<br>
+
+Leverage Artificial Intelligence and automation safely and effectively in modern defensive security operations.
+
+**Planned topics:**
+- AI-assisted alert triage, log summarization, and incident timeline generation
+- Drafting and validating detection rules (Sigma, YARA, Wazuh) with AI workflows
+- Anomaly detection and behavioral baselining fundamentals
+- Security guardrails for AI in the SOC (data privacy, hallucination checks, human-in-the-loop review)
+- Defending against AI-assisted phishing, reconnaissance, and automated attacks
+
+</details>
+
 ---
 
 ## Learning Outcomes
@@ -388,12 +451,13 @@ After completing this handbook, you will be able to:
 
 | Category | Technologies |
 |---|---|
-| **Operating Systems** | Ubuntu Server · Windows 11 · Kali Linux |
+| **Operating Systems** | Ubuntu Server · CentOS Stream 9 / RHEL · Windows 11 · Windows Server 2019 · Kali Linux |
 | **SIEM / XDR** | Wazuh |
+| **Identity & Infrastructure** | Active Directory (AD DS) · DNS · DHCP · Samba · vsftpd · xrdp · SELinux |
 | **Virtualization** | VirtualBox · VMware Workstation |
-| **Detection** | Sigma · YARA · Sysmon |
+| **Detection (Active & Planned)** | Windows Event Viewer · Sigma · YARA · Sysmon |
 | **Frameworks** | MITRE ATT&CK · NIST CSF · CISSP Domains |
-| **Planned** | Splunk · Microsoft Sentinel · Elastic Stack · Security Onion |
+| **Planned** | AI/LLM SOC Workflows · OS Internals · Splunk · Microsoft Sentinel · Elastic Stack · Security Onion |
 
 ---
 
@@ -430,22 +494,43 @@ Follow the learning roadmap sequentially. Each module builds on the knowledge fr
 
 ## Repository Progress
 
-| Module | Status |
-|---|---|
-| Repository Structure & Documentation | ✅ Complete |
-| Cybersecurity Foundations | ✅ Complete |
-| Linux Fundamentals | ✅ Complete |
-| System & Network Administration (SNA) Foundations | ✅ Complete |
-| Windows Fundamentals | 🚧 In Progress |
-| Security Operations — Ubuntu Server Guide | ✅ Complete |
-| Security Operations — Windows 11 Guide | ✅ Complete |
-| Security Operations — Kali Linux Guide | ✅ Complete |
-| Security Operations — Wazuh Deployment Guide | ✅ Complete |
-| Threat Detection (Sysmon · Sigma · YARA) | 📋 Planned |
-| Threat Hunting | 📋 Planned |
-| Incident Response | 📋 Planned |
-| Detection Engineering | 📋 Planned |
-| Blue Team / SOC Analyst | 📋 Planned |
+| Module / Track | Status | Details |
+|---|---|---|
+| Repository Structure & Documentation | ✅ Complete | Standards, guides, contributing & structure docs |
+| Cybersecurity Foundations | ✅ Complete | NIST CSF, CISSP 8 Domains, Logs & SIEM theory |
+| Linux Fundamentals | ✅ Complete | 14 chapters, 14 labs + solutions, cheat sheet |
+| Windows Fundamentals | ✅ Complete | 16 chapters, 14 labs + solutions, cheat sheets & commands |
+| Windows Active Directory Lab | ✅ Complete | 10-phase AD lab (`kashiflab.local`) attack & defense |
+| System & Network Administration (SNA) | ✅ Complete | 8 modules (incl. Package Management & SELinux), 9 cheatsheets, server assignments |
+| Security Operations — Home Lab Guides | ✅ Complete | Ubuntu Server, Windows 11, Kali Linux, Wazuh SIEM |
+| Operating Systems (OS) Internals | 📋 Planned | Kernel/user space, memory, processes, Windows & Linux internals |
+| Threat Detection (Sysmon · Sigma · YARA) | 📋 Planned | Sysmon configs, Sigma rules, YARA malware signatures |
+| AI for Blue Team & SOC Automation | 📋 Planned | AI-assisted triage, rule drafting, anomaly detection, SOC automation |
+| Threat Hunting | 📋 Planned | MITRE ATT&CK hypothesis-driven hunting |
+| Incident Response | 📋 Planned | NIST IR lifecycle, forensics, memory analysis, reporting |
+| Detection Engineering | 📋 Planned | Detection-as-code, Sigma pipelines, alert tuning |
+| Blue Team / SOC Analyst | 📋 Planned | Triage workflows, metrics, portfolio & career readiness |
+
+---
+
+## 🚀 Future Roadmap (Planned Expansions)
+
+This repository is structured to grow continuously into a complete, modern Blue Team knowledge base. Upcoming additions focus on four core expansion pillars:
+
+```mermaid
+flowchart LR
+    NOW["Current Foundation<br/>Linux, Windows, AD Lab, SNA, Wazuh"] --> OS["OS Internals<br/>Kernel, Memory, PE/ELF, /proc"]
+    NOW --> YARA["YARA and Detection<br/>YARA Rules, Sigma, Sysmon"]
+    NOW --> AI["AI in Blue Team<br/>Log Triage, Rule Gen, Anomaly Detection"]
+    OS --> SOC["Full SOC Readiness<br/>Threat Hunting, IR, Detection Engineering"]
+    YARA --> SOC
+    AI --> SOC
+```
+
+- **Operating Systems (OS) Internals:** Dedicated deep-dives into process execution, virtual memory, system calls, Windows PE/LSASS/Registry internals, and Linux ELF/`/proc`/kernel security.
+- **YARA & Malware Detection:** Step-by-step YARA rule authoring (strings, hex patterns, regex, conditions, modules), scanning endpoints/artifacts, and combining YARA with Wazuh FIM and Sigma.
+- **AI in Security Operations:** Practical playbooks for using AI/LLMs safely in SOC triage, log normalization, Sigma/YARA rule drafting, anomaly detection, and defending against AI-enabled threats.
+- **Enterprise SIEM & Threat Hunting Expansion:** Additional hands-on labs for MITRE ATT&CK hunting, Incident Response forensics, Splunk, Microsoft Sentinel, Elastic Stack, and Security Onion.
 
 ---
 
